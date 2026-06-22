@@ -80,6 +80,7 @@ venv/
 ENV/
 env.bak/
 venv.bak/
+entorno-ia/
 
 # Spyder project settings
 .spyderproject
